@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # Feature 1 - Praise
