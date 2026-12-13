@@ -37,8 +37,7 @@ characters, sentences paragraphs and lines.
 
 Michael: Menu, search & output
 Michael will be responsible for developing the interactive menu, implementing word 
-searches and its functionality, displaying text statistics, saving modified and unmodified 
-results to a file, and handling invalid user input
+searches and its functionality, displaying text statistics, Saving original, unmodified text and generated text analysis results to separate files and handling invalid user input
 The three of us will collaborate on testing, debugging, integrating features managing github 
 branches and completing the documentation.
 # Authors
