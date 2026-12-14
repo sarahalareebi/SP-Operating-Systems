@@ -41,4 +41,4 @@ searches and its functionality, displaying text statistics, Saving original, unm
 The three of us will collaborate on testing, debugging, integrating features managing github 
 branches and completing the documentation.
 # Authors
-Sarah Al-Areebi, Praise Olaniyi, and Micheal Makinde
+Sarah Al-Areebi and Praise Olaniyi
