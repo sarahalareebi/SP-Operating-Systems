@@ -1,9 +1,10 @@
 #!/bin/bash
 
-# Feature 2 - Praise
+# Feature 4 - Praise
 # Word and Character Counter
 # Additional Text Counting
 # Count characters without spaces
+
 count_without_spaces() {
     echo "Characters without whitespace:"
     tr -d '[:space:]' < input.txt | wc -m
@@ -12,7 +13,7 @@ count_without_spaces() {
 # Count sentences
 count_sentences() {
     echo "Number of sentences:"
-    grep -o '[.!?]' input.txt | wc -l
+    grep -Eo '[.!?]+' input.txt | wc -l
 }
 
 # Count paragraphs
