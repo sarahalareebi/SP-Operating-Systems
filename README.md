@@ -4,41 +4,100 @@ Word and character counter
 
 Operating Systems project
 
-In this project, we will be doing a word and character counter developed with the use of 
-bash shell scripting in Linux.
+The Word and Character Counter is a shell-based application developed using Bash scripting and Linux commands.
 
-The purpose of this project is to create a menu-driven program that allows users to enter 
-texts manually or load text from a file. This program will analyze the text and provide 
-statistics such as word count (wc), character count, sentence count, paragraph count, and 
-word frequency.
+The purpose of this project is to allow users to analyze text efficiently and obtain useful information without having to manually count words, characters, sentences, paragraphs, or other text elements.
+
+The application provides basic and advanced text analysis through an interactive menu. A web-based interface was also developed using HTML and JavaScript to provide a more user-friendly experience.
+
+# Project Features
+
+Feature 1 – Basic Text Analysis
+Total word count
+Total character count
+Sentence count
+Paragraph count
+Line count
+
+Feature 2 – Advanced Word Analysis
+Number of unique words
+Five most frequently occurring words
+Longest word
+Shortest word
+Average word length
+
+Feature 3 – Text Input and Basic Counting
+Accepts text input for analysis
+Processes text input
+Performs basic counting operations
+Displays counting results
+
+Feature 4 – Additional Text Counting
+Performs additional text counting operations
+Extends basic text analysis functionality
+Displays additional text analysis results
+
+Additional Functionality
+Interactive terminal menu
+File validation
+Error handling
+HTML and JavaScript interface
+Analyze Text and Clear Text buttons
+
 # Installation
-Steps to install and run the project
+Clone the GitHub repository:
+
+git clone https://github.com/sarahalareebi/SP-Operating-Systems.git
+
+Navigate to the project directory:
+
+cd SP-Operating-Systems
+
+Run the application:
+
+bash script.sh
+
 # Usage
-The main objectives of our project are to:
-- Allow users to enter text manually or load text from a .txt file
-- Count words, characters, sentences, paragraphs, and lines
-- Identify unique words and calculate word frequency
-- Find the most common, longest, shortest words
-- Calculate average word length
-- Allow users to search for specific words
-- Create a menu that’s interactive for navigating through the program
-- Display texts statistics and save results to a file
+After running the application, users can select an available option from the interactive menu and provide the required input.
+Users can perform multiple text analysis operations until they select the exit option.
+The web-based interface can also be accessed by opening index.html in a web browser.
 
-List of who is doing what in this project:
+# Linux Commands and Shell Scripting Concepts
 
-Sarah: Advanced Word analysis
-I will be responsible for implementing unique word counting’s, word frequency and 
-analyzing, identifying the most common word, searching for the longest and shortest 
-words, and calculating average word length.
+The project incorporates the following Linux commands:
 
-Praise: Text input and basic counting
-Praise will be responsible for implementing manual text input, text files, counting words, 
-characters, sentences paragraphs and lines.
+wc
+grep
+awk
+tr
+sort
+uniq
+head
+echo
+read
 
-Michael: Menu, search & output
-Michael will be responsible for developing the interactive menu, implementing word 
-searches and its functionality, displaying text statistics, Saving original, unmodified text and generated text analysis results to separate files and handling invalid user input
-The three of us will collaborate on testing, debugging, integrating features managing github 
-branches and completing the documentation.
+The project also incorporates Bash scripting concepts such as variables, conditional statements, while loops, case statements, positional parameters, pipes, command substitution, and input redirection.
+
+
+Team Contributions
+
+Sarah Al-Areebi – Team Lead
+
+Feature 1 – Basic Text Analysis
+
+Feature 2 – Advanced Word Analysis
+
+Main interactive menu (script.sh)
+JavaScript functionality (script.js)
+Web-based interface
+GitHub repository management
+Feature integration and debugging
+Project documentation
+
+Praise Olaniyi – Team Member
+Feature 3 – Text Input and Basic Counting
+Feature 4 – Additional Text Counting
+
+
 # Authors
 Sarah Al-Areebi and Praise Olaniyi
