@@ -79,19 +79,21 @@ read
 The project also incorporates Bash scripting concepts such as variables, conditional statements, while loops, case statements, positional parameters, pipes, command substitution, and input redirection.
 
 
-Team Contributions
-
+# Team Contributions
 Sarah Al-Areebi – Team Lead
-
 Feature 1 – Basic Text Analysis
-
 Feature 2 – Advanced Word Analysis
 
 Main interactive menu (script.sh)
+
 JavaScript functionality (script.js)
+
 Web-based interface
+
 GitHub repository management
+
 Feature integration and debugging
+
 Project documentation
 
 Praise Olaniyi – Team Member
